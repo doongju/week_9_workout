@@ -1,0 +1,11 @@
+version: '3.8' # Docker Compose 버전 지정
+
+services:
+  web:
+    # 1. 현재 폴더(.)의 Dockerfile을 사용해 이미지를 빌드
+    build: .
+    
+    
+    ports:
+      - "80:80"
+      

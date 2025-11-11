@@ -1,0 +1,6 @@
+{
+  "front_end": "리엑트 네이티브",
+  "back_end": "Firebase",
+  "runtime": "Node.js",
+  "deploy": "Expo Go"
+}

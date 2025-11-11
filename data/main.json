@@ -1,0 +1,10 @@
+{
+  "project_title": "캡스톤 프로젝트 소개 (스마트 캠퍼스 내비게이션)",
+  "api_list": [
+    "/api/subject",
+    "/api/rationale",
+    "/api/features",
+    "/api/environment",
+    "/api/team"
+  ]
+}

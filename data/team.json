@@ -1,0 +1,22 @@
+{
+  "team_members": [
+    {
+      "name": "김동주",
+      "role": "프로젝트 총괄 (PL) / 백엔드 개발",
+      "responsibilities": "백엔드",
+      "collaboration": "Git-flow"
+    },
+    {
+      "name": "김영한",
+      "role": "프론트 ppt 발표",
+      "responsibilities": "프론트엔드",
+      "collaboration": "Git-flow"
+    },
+    {
+      "name": "김도환",
+      "role": "백엔드 개발",
+      "responsibilities": "백엔드",
+      "collaboration": "Git-flow"
+    }
+  ]
+}
